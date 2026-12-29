@@ -5,3 +5,4 @@
 День 4: Разобрал базовые типы (bool, address, string), структуры (struct), массивы, память (memory/storage) и словари (mapping) - с нуля написал и скомпилировал 4 контракта
 День 5: Закрепил структуры (struct), массивы и словари (mapping) на практике - с нуля написал и скомпилировал 2 контракта
 День 6: Разобрал первые 2 логические уязвимости смарт-контрактов (Broken Access Control и отсутствие проверки баланса), освоил msg.sender и require, написал первый набор тестов в Foundry
+День 7: sdryuiolfrtg6yhuiop.;[;/fr5t7gyhujnimkpo,lp;.evbgyhnuyjimkolp;rf5t7ygbhunijmkol,;rtygbhunijmko,lp;.wesdrcftvgybhunjikmol,;
